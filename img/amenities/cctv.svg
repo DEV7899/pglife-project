@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595pt" height="842pt" viewBox="0 0 595 842" version="1.1">
+<defs>
+<clipPath id="clip1">
+  <path d="M 0 123.5 L 595 123.5 L 595 718.5 L 0 718.5 Z M 0 123.5 "/>
+</clipPath>
+<image id="image5" width="24" height="24" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAIAAABvFaqvAAAABmJLR0QA/wD/AP+gvaeTAAAC+ElEQVQ4jX1VO0szURC9z91NQEihhYWFKSwN2AlaRAUbW4sQRRALETv/hWCRwspC8C8IdhZR0MZatDConX/A7H3OV5zkfktQp9hd5s7jzMyZu5yI2FistVmWee+VUux3SQYhBM65EIIxxmOMnHMi4pzjTErJGKsmqAoRwTNZIjSHA56IZYzRWsP6RwkhEJFSiohijAjHY4w4ruL6A1EygE2qQyR/7/1wOKw6/CgpMRrEGAOoUWnGmDzPYTEcDmu12m91TYhzTmtNRCzGuLu7WwWstf7DE5ac87OzMyIiohBCjJET0czMzOXl5erqKg6qxf8oSqnj4+MQwv7+vrV2dna21Wopxtj29na/39/a2sJE8URQzA7T+fz83NzcFEJcX1/X6/V+v//19RVCuLu7897zGOPj42On03l9fS2KAs2bmD00p6en39/fIYRGo/H8/Ly8vHxwcMAYQ25mrSWiubm5+/v7GKNzDjRJxaePwWDQbDYXFhbe398PDw/Pz89xCsgKre10OhcXFysrK4n7SFVt8Pz8/NvbG9pnrRVCQC+lNMYoxOt2u2tra9ZazrnWGpRBFGwWNglBQwhZloFT0Od5LvC1uLg4PT19c3MDgMhGRGVZAiMYCzZKKb33QgghhFLKew8XgUL29vaurq6AwhgDshVFgXCcc6UUhlCWpRCi1+ttbGy02+0sy4hoxOwQwsfHR6vVenh4qNVqWmvvvdbaWssYy/McsZC1KIqTk5N6vb6zs8M5bzQaS0tLI47gub6+XuUh8mdZVqUCatda93o9DHREYxoLVGDD7e1tu92GpizLZOO9h4H33jlXZYnAK4GqNlsIYa3FMjvn0GatNdYd4dj4GlCJLIk+1tqXl5epqSnUBVqjXygTA027jdCjHjnnjo6OcKaUajabT09PqIKInHMJsvceWKA3xkDPrbUpNpKnpU33Fhvfcwl4onW6Kv6Pv1qjc05KiaC4nkFxKWWV8SgQlObAmVZMCDHxn0j/hYnfBlwS8H929qLHO/H0RwAAAABJRU5ErkJggg=="/>
+</defs>
+<g id="surface1">
+<g clip-path="url(#clip1)" clip-rule="nonzero">
+<use xlink:href="#image5" transform="matrix(24.791667,0,0,24.791667,0,123.5)"/>
+</g>
+</g>
+</svg>
